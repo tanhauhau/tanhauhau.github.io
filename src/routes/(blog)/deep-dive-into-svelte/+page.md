@@ -23,7 +23,7 @@ If you are:
 
 - **Interested learning how to write Svelte application?**
 
-  Please follow along [Svelte's interactive tutorial](https://svelte.dev/tutorial/basics), I find it very helpful and it get me started in no time!
+  Please follow along [Svelte's interactive tutorial](https://svelte.dev/tutorial/svelte/welcome-to-svelte), I find it very helpful and it get me started in no time!
 
 Because, I will be going deep level by level, guiding you through the source code sometimes, explaining how Svelte works.
 
